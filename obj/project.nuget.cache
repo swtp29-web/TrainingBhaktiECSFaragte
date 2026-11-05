@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "B2lssplEySo=",
+  "success": true,
+  "projectFilePath": "C:\\AWSBasic\\EcsFargateDemo\\EcsFargateDemo\\EcsFargateDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bhaktiukarde\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.12\\microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "C:\\Users\\bhaktiukarde\\.nuget\\packages\\microsoft.openapi\\2.12.0\\microsoft.openapi.2.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}

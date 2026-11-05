@@ -1,0 +1,6 @@
+@EcsFargateDemo_HostAddress = http://localhost:5128
+
+GET {{EcsFargateDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
